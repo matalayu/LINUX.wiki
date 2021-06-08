@@ -4,14 +4,14 @@ How To Create Banner :-
 1. Edit issue.net file
 # vi /etc/issue.net
 
-###############################################################
-#                                                             #
-#                         ALERT!                              #
-#           You are entering into a secured area              #
-#        All connections are monitored and recorded           #
-#  Disconnect IMMEDIATELY if you are not an authorized user!  #
-#                                                             #
-###############################################################
+ ###############################################################
+ #                                                             #
+ #                         ALERT!                              #
+ #           You are entering into a secured area              #
+ #        All connections are monitored and recorded           #
+ #  Disconnect IMMEDIATELY if you are not an authorized user!  #
+ #                                                             #
+ ###############################################################
 
 2. Edit SSHD config file
 # vi /etc/ssh/sshd_config
